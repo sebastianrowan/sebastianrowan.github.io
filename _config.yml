@@ -5,7 +5,7 @@
 title: Sebastian Rowan # the website title (if blank, full name will be used instead)
 first_name: Sebastian
 middle_name:
-last_name: Rowan, Ph.D.
+last_name: Rowan
 email:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
