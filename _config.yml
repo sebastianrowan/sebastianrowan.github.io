@@ -5,8 +5,8 @@
 title: Sebastian Rowan # the website title (if blank, full name will be used instead)
 first_name: Sebastian
 middle_name:
-last_name: Rowan
-email: sebastian.rowan@unh.edu
+last_name: Rowan, Ph.D.
+email:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
 footer_text: >
@@ -71,7 +71,7 @@ github_username: sebastianrowan
 linkedin_username: sebastian-rowan-72490170
 orcid_id: 0000-0002-0085-3906
 research_gate_profile: Sebastian-Rowan-2
-work_url: https://sites.google.com/view/moresearchgroup
+# work_url: 
 
 # contact_note: >
 # You can even add a little note about which of these is the best way to reach you.
